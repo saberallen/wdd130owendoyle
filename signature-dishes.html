@@ -4,159 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Signature Dishes | Taste of Iquitos</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --green: #1B4332;
-            --terracotta: #D97736;
-            --plantain: #F4A261;
-            --cream: #FAF8F5;
-        }
-
-        * { box-sizing: border-box; }
-
-        body {
-            margin: 0;
-            padding: 16px;
-            background: var(--cream);
-            color: #2b2b2b;
-            font-family: "Open Sans", Arial, sans-serif;
-            line-height: 1.6;
-        }
-
-        /* Outer frame, like the wireframe's border */
-        .page {
-            max-width: 1000px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .content { display: flex; flex-direction: column; gap: 16px; }
-
-        h1, h2 {
-            font-family: "Playfair Display", Georgia, serif;
-            color: var(--green);
-            margin: 0 0 8px;
-        }
-
-        a { color: var(--terracotta); }
-
-        /* Header: logo box left, nav bar right */
-        header {
-            display: flex;
-            align-items: stretch;
-            gap: 16px;
-        }
-
-        header img {
-            display: block;
-            height: 80px;
-            width: auto;
-            background: #fff;
-            border: 2px solid var(--green);
-            border-radius: 6px;
-            padding: 6px;
-        }
-
-        nav {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 8px 24px;
-            background: var(--green);
-            border-radius: 6px;
-            padding: 8px 16px;
-        }
-
-        nav a {
-            color: var(--cream);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        nav a:hover,
-        nav a:focus { color: var(--plantain); text-decoration: underline; }
-
-        /* Title banner */
-        .intro {
-            background: #fff;
-            border: 2px solid var(--green);
-            border-radius: 6px;
-            padding: 20px 24px;
-            text-align: center;
-        }
-
-        .intro h1 { font-size: 2rem; }
-        .intro p { margin: 0; }
-
-        /* Two-column rows: image + text, alternating sides */
-        .row {
-            display: flex;
-            gap: 16px;
-            align-items: stretch;
-        }
-
-        .row > * { min-width: 0; }
-
-        .row img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            min-height: 220px;
-            object-fit: cover;
-            border: 2px solid var(--green);
-            border-radius: 6px;
-        }
-
-        .row .photo { flex: 1.2; }
-
-        .card {
-            flex: 1;
-            background: #fff;
-            border: 2px solid var(--green);
-            border-top: 6px solid var(--terracotta);
-            border-radius: 6px;
-            padding: 20px 24px;
-        }
-
-        .card p { margin: 0; }
-
-        .card.wide { flex: none; width: 100%; }
-
-        /* Footer */
-        footer {
-            background: var(--green);
-            color: var(--cream);
-            border-radius: 6px;
-            padding: 14px 24px;
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 6px 20px;
-            text-align: center;
-        }
-
-        footer p { margin: 0; }
-        footer a { color: var(--plantain); }
-
-        /* Stack on phones */
-        @media (max-width: 700px) {
-            header { flex-direction: column; }
-            header img { align-self: flex-start; height: 64px; }
-            .row { flex-direction: column; }
-            .row img { min-height: 0; height: auto; aspect-ratio: 11 / 6; }
-        }
-    </style>
 </head>
 <body>
-
-    <div class="page">
 
     <header>
         <img src="logo.png" alt="Taste of Iquitos Logo">
@@ -168,9 +17,9 @@
         </nav>
     </header>
 
-    <main class="content">
+    <main>
 
-        <section class="intro">
+        <section>
             <h1>Must-Try Dishes of Iquitos</h1>
             <p>
                 If it is your first time visiting the jungle, start with
@@ -179,50 +28,38 @@
             </p>
         </section>
 
-        <section class="row">
-            <div class="photo">
-                <img src="juene-dish.jpg"
-                    alt="Unwrapped juane served on a plate with pickled red onions and fresh cocona salsa">
-            </div>
-            <div class="card">
-                <h2>Juane</h2>
-                <p>
-                    Often considered the flagship dish of the Peruvian
-                    Amazon, juane consists of seasoned rice, chicken,
-                    boiled egg, and olives wrapped tightly inside a bijao
-                    leaf and boiled. The leaf infuses the rice with a
-                    subtle, earthy aroma that makes it a favorite for
-                    picnics and festivals.
-                </p>
-            </div>
+        <section>
+            <h2>Juane</h2>
+            <img src="juene-dish.jpg"
+                alt="Unwrapped juane served on a plate with pickled red onions and fresh cocona salsa">
+            <p>
+                Often considered the flagship dish of the Peruvian Amazon,
+                juane consists of seasoned rice, chicken, boiled egg, and
+                olives wrapped tightly inside a bijao leaf and boiled. The
+                leaf infuses the rice with a subtle, earthy aroma that
+                makes it a favorite for picnics and festivals.
+            </p>
         </section>
 
-        <section class="row">
-            <div class="card">
-                <h2>Tacacho con Cecina</h2>
-                <p>
-                    A hearty breakfast or lunch staple made from roasted
-                    green plantains mashed with pork cracklings (tacacho),
-                    served alongside tender, smoky cured pork (cecina) and
-                    spiced chorizo.
-                </p>
-            </div>
-            <div class="photo">
-                <img src="tacacho-cecina.jpg"
-                    alt="Close-up plate of golden tacacho balls next to sliced smoky cecina">
-            </div>
+        <section>
+            <h2>Tacacho con Cecina</h2>
+            <img src="tacacho-cecina.jpg"
+                alt="Close-up plate of golden tacacho balls next to sliced smoky cecina">
+            <p>
+                A hearty breakfast or lunch staple made from roasted green
+                plantains mashed with pork cracklings (tacacho), served
+                alongside tender, smoky cured pork (cecina) and spiced
+                chorizo.
+            </p>
         </section>
 
-        <section class="row">
-            <div class="card wide">
-                <h2>Patarashca</h2>
-                <p>
-                    Fresh river fish seasoned with garlic, cilantro,
-                    onions, and local aj&iacute; dulce peppers, wrapped in
-                    a banana leaf and grilled over hot coals until tender
-                    and smoky.
-                </p>
-            </div>
+        <section>
+            <h2>Patarashca</h2>
+            <p>
+                Fresh river fish seasoned with garlic, cilantro, onions,
+                and local aj&iacute; dulce peppers, wrapped in a banana
+                leaf and grilled over hot coals until tender and smoky.
+            </p>
         </section>
 
     </main>
@@ -230,13 +67,7 @@
     <footer>
         <p>Copyright &copy; 2026 Owen Doyle</p>
         <a href="site-plan.html">Site Plan</a>
-        <span>
-            <a href="#">Instagram</a> &middot;
-            <a href="#">Facebook</a>
-        </span>
     </footer>
-
-    </div>
 
 </body>
 </html>
