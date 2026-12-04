@@ -48,6 +48,11 @@ nav a:hover {
     color: #e5bd69;
 }
 
+/* White bullets for the nav list */
+nav li::marker {
+    color: white;
+}
+
 /* Main Content */
 main {
     max-width: 1200px;
@@ -139,5 +144,51 @@ footer a {
 
     section {
         padding: 20px;
+    }
+}
+
+/* Child Pages (Signature Dishes, Markets & Etiquette) */
+.page-intro {
+    text-align: center;
+}
+
+.page-intro h1,
+.feature-text h2,
+.feature-text-only h2 {
+    margin-top: 0;
+}
+
+.page-intro p {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Image and text side by side, as in the child-page wireframe */
+.feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.feature img {
+    width: 100%;
+    max-height: 340px;
+    object-fit: cover;
+}
+
+/* Puts the image on the right for the second row */
+.feature-reverse img {
+    order: 2;
+}
+
+@media screen and (max-width: 650px) {
+    .feature {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .feature-reverse img {
+        order: 0;
     }
 }
